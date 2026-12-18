@@ -1,5 +1,7 @@
 # Etios Converter
 
+[![CI](https://github.com/mggcmatheus/etios-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/mggcmatheus/etios-converter/actions/workflows/ci.yml)
+
 App desktop (Tauri + React) que converte MP3 para o formato que o som antigo do
 Toyota Etios consegue ler, e grava direto no pendrive.
 
