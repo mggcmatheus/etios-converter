@@ -1,0 +1,45 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 15px;
+  color: #e6e6e6;
+  background: #1b1d22;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.container { max-width: 820px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px; height: 100vh; }
+h1 { margin: 0; font-size: 1.5rem; }
+.subtitulo { margin: 0; color: #9aa0aa; }
+
+button { padding: 8px 14px; border: 1px solid #3a3f4a; border-radius: 6px; background: #272a31; color: inherit; cursor: pointer; }
+button:hover:not(:disabled) { background: #323640; }
+button:disabled { opacity: 0.5; cursor: default; }
+button.primario { background: #2f6fed; border-color: #2f6fed; }
+button.primario:hover:not(:disabled) { background: #4580f5; }
+
+.barra { display: flex; gap: 8px; align-items: center; }
+
+.lista { list-style: none; margin: 0; padding: 0; flex: 1; min-height: 120px; overflow-y: auto; border: 1px solid #3a3f4a; border-radius: 6px; }
+.item { display: flex; align-items: center; gap: 12px; padding: 6px 10px; border-bottom: 1px solid #272a31; }
+.item .nome { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .status { font-size: 0.8rem; color: #9aa0aa; }
+.item.convertendo .status { color: #e5b94a; }
+.item.ok .status { color: #4ec27a; }
+.item.erro .status { color: #ef5b5b; }
+.item button { padding: 0 8px; }
+.vazio { padding: 16px; color: #9aa0aa; }
+
+.opcoes { display: flex; flex-direction: column; gap: 10px; }
+.linha { display: flex; gap: 12px; align-items: center; }
+.destino { color: #9aa0aa; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+label { display: flex; gap: 10px; align-items: center; }
+label input[type="number"] { width: 80px; padding: 6px; background: #272a31; color: inherit; border: 1px solid #3a3f4a; border-radius: 6px; }
+.check { gap: 8px; }
+
+.erro { color: #ef5b5b; margin: 0; }
+.mensagem { margin: 0; color: #4ec27a; }
+
+.duplicada { font-size: 0.75rem; color: #e5b94a; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item.pulada .nome { opacity: 0.5; }
+.dica { margin: 0; color: #9aa0aa; font-size: 0.85rem; }
