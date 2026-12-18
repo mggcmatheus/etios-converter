@@ -15,6 +15,7 @@ uso.
 make ffmpeg                  # uma vez: baixa o ffmpeg estático (sidecar do Tauri)
 make app-dev                 # abre o app em desenvolvimento
 make test                    # cargo test + pnpm build
+make captura                 # regera docs/captura.png (README); dados de exemplo, nunca reais
 cd src-tauri && cargo test   # só o backend (precisa de ffmpeg e ffprobe no PATH)
 pnpm build                   # typecheck + build do frontend
 ```

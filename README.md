@@ -6,6 +6,10 @@ Toyota Etios consegue ler, e grava direto no pendrive.
 Substitui o script `etios_convert.sh`, com interface para escolher vários
 arquivos (ou uma pasta inteira) e converter tudo de uma vez.
 
+![Etios Converter convertendo uma lista de músicas](docs/captura.png)
+
+*A captura usa dados de exemplo; a duplicada aparece em amarelo e é pulada.*
+
 ## Formato aceito pelo carro
 
 | Característica | Valor |

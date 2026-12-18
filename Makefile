@@ -1,4 +1,4 @@
-.PHONY: app-dev ffmpeg test
+.PHONY: app-dev ffmpeg test captura
 
 # Abre o app em modo desenvolvimento (precisa do ffmpeg embutido, veja `make ffmpeg`).
 app-dev:
@@ -12,3 +12,7 @@ ffmpeg:
 test:
 	cd src-tauri && cargo test
 	pnpm build
+
+# Regera docs/captura.png (Chromium + IPC simulado, com dados de exemplo).
+captura:
+	node scripts/captura.mjs
